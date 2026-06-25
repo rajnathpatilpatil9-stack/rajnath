@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <title>Document</title>
+    <style>
+        .parent {
+            display: flex;
+            flex-direction: row;
+
+        }
+        .parent :hover{
+            box-shadow: 3px 3px 3px 3px orange;
+        }
+
+        .foo {
+            border: 2px solid black;
+            width: 300px;
+
+            background-color: antiquewhite;
+            margin: 30px;
+        }
+
+        .foo button {
+            background-color: orange;
+            border: 0px;
+            height: 25px;
+            width: 100px;
+        }
+
+
+        .chil {
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+
+
+        }
+    </style>
+
+</head>
+
+<body>
+    <h1 align="center"> Popular dishes</h1>
+    <div class="parent">
+
+        <div class="foo">
+            <img src="pizza.jpg" width="300px" height="200px">
+            <h1>farmhouse pizza </h1>
+            <p align="center">cheese burst with fresh veggies and special herbs </p>
+            <div class="chil">
+                <h3>Rs.249</h3>
+                <button>Add to card</button>
+            </div>
+
+        </div>
+        <div class="foo">
+            <img src="burger.jpg" width="300px" height="200px">
+            <h1>Classic Veg Burger</h1>
+            <p align="center">crispy pacty with cheese slice and tangy mayo sauce </p>
+            <div class="chil">
+                <h3>Rs.249</h3>
+                <button>Add to card</button>
+            </div>
+        </div>
+        <div class="foo">
+
+
+            <img src="fries.jpg" width="300px" height="200px">
+            <h1>peri peri fries</h1>
+            <p align="center">Golden fries tosset in spicy peri masala </p>
+            <div class="chil">
+                <h3>Rs.249</h3>
+                <button>Add to card</button>
+            </div>
+        </div>
+
+
+
+
+    </div>
+</body>
+
+</html>
